@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Location</title>
+
+   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="location.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">🍕 Mommy's Pizza</div>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="location.html">Locations</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+     
+    </nav>
+  </div>
+</header>
+
+<div class="page-content">
+  <div class="sidebar">
+    <h2>Nearby Outlets</h2>
+    <div id="selected-outlet" class="selected-outlet-msg"></div>
+
+    <div class="store-card">
+      <h3>Wattala</h3>
+      <p>No.335, Negombo Road, Wattala</p>
+      <div class="info">
+        <span>0.7 km • 3 mins</span>
+        <button class="order-btn">Order</button>
+      </div>
+    </div>
+
+    <div class="store-card">
+      <h3>Enderamulla</h3>
+      <p>No.459, Enderamulla, Wattala</p>
+      <div class="info">
+        <span>2.4 km • 10 mins</span>
+        <button class="order-btn">Order</button>
+      </div>
+    </div>
+
+    <div class="store-card">
+      <h3>Mattakkuliya</h3>
+      <p>No.851, Aluthmawatha Road, Colombo 15</p>
+      <div class="info">
+        <span>3.5 km • 14 mins</span>
+        <button class="order-btn">Order</button>
+      </div>
+    </div>
+
+    <div class="store-card">
+      <h3>Kiribathgoda</h3>
+      <p>No.70A, Kandy Road, Dalugama, Kelaniya</p>
+      <div class="info">
+        <span>3.7 km • 15 mins</span>
+        <button class="order-btn">Order</button>
+      </div>
+    </div>
+  </div>
+<div id="loader">
+  <div class="spinner">
+    🍕
+  </div>
+</div>
+
+  <div id="map"></div>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: support@pizzahut.com</p>
+      <p>Phone: +1 234 567 890</p>
+      <p>Location: 123 Pizza Street, Sri Lanka</p>
+    </div>
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Mommy's Pizza. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="location.js"></script>
+</body>
+</html>
