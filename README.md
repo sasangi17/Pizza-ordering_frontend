@@ -61,3 +61,5 @@ The interface is modern, mobile-friendly, and designed with interactive UI compo
 ## Author
 **Sasangi Samadara** – Frontend Developer  
  [Live Demo](https://sasangi17.github.io/Pizza-ordering_frontend/)
+
+ ![Image Description](https://github.com/sasangi17/Pizza-ordering_frontend/blob/d562a8a25bf708e010ffbafa68ba823d49909da9/Pizza%20ordring.png)
